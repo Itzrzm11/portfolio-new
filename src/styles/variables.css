@@ -1,0 +1,58 @@
+:root {
+  /* Core palette */
+  --color-bg: #050816;
+  --color-bg-alt: #0a0f24;
+  --color-primary: #00f5ff;
+  --color-secondary: #7b61ff;
+  --color-accent: #00ffa3;
+  --color-white: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.65);
+  --color-text-faint: rgba(255, 255, 255, 0.4);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-bg-strong: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 16px;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  --gradient-accent: linear-gradient(135deg, var(--color-accent), var(--color-primary));
+  --gradient-radial-glow: radial-gradient(circle, rgba(0, 245, 255, 0.15) 0%, rgba(0, 245, 255, 0) 70%);
+
+  /* Typography */
+  --font-heading: 'Orbitron', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Layout */
+  --max-width: 1240px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s var(--ease-out);
+  --transition-med: 0.4s var(--ease-out);
+
+  /* Shadows / glow */
+  --shadow-glow-primary: 0 0 24px rgba(0, 245, 255, 0.35);
+  --shadow-glow-secondary: 0 0 24px rgba(123, 97, 255, 0.35);
+  --shadow-glow-accent: 0 0 24px rgba(0, 255, 163, 0.35);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.45);
+
+  --z-bg: 0;
+  --z-content: 10;
+  --z-nav: 100;
+  --z-overlay: 200;
+}

@@ -1,0 +1,81 @@
+.cert-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.cert-carousel__arrow {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--glass-border);
+  color: var(--color-white);
+  transition: border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cert-carousel__arrow:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: scale(1.08);
+}
+
+.cert-carousel__viewport {
+  position: relative;
+  flex: 1;
+  height: 210px;
+  overflow: hidden;
+}
+
+.cert-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.6rem;
+  padding: var(--space-lg);
+}
+
+.cert-card__icon {
+  font-size: 2.4rem;
+  color: var(--color-accent);
+  margin-bottom: 0.3rem;
+}
+
+.cert-card h3 {
+  font-size: 1.05rem;
+}
+
+.cert-card p {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-faint);
+}
+
+.cert-carousel__dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: var(--space-md);
+}
+
+.cert-carousel__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.cert-carousel__dot.is-active {
+  background: var(--gradient-primary);
+  transform: scale(1.3);
+}

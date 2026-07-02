@@ -1,0 +1,108 @@
+.bg-effects {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-bg);
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--color-bg);
+}
+
+.bg-grid {
+  position: absolute;
+  inset: -2px;
+  background-image: linear-gradient(rgba(0, 245, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 20%, #000 40%, transparent 100%);
+  animation: gridDrift 40s linear infinite;
+}
+
+@keyframes gridDrift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 48px 96px, 48px 96px; }
+}
+
+.bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+  will-change: transform;
+}
+
+.bg-blob-primary {
+  width: 480px;
+  height: 480px;
+  top: -10%;
+  left: -8%;
+  background: var(--color-primary);
+  animation: blobFloat 22s ease-in-out infinite;
+}
+
+.bg-blob-secondary {
+  width: 520px;
+  height: 520px;
+  bottom: -12%;
+  right: -10%;
+  background: var(--color-secondary);
+  animation: blobFloat 26s ease-in-out infinite reverse;
+}
+
+.bg-blob-accent {
+  width: 380px;
+  height: 380px;
+  top: 45%;
+  left: 55%;
+  background: var(--color-accent);
+  opacity: 0.18;
+  animation: blobFloat 30s ease-in-out infinite;
+}
+
+@keyframes blobFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, 60px) scale(1.08); }
+  66% { transform: translate(-30px, -40px) scale(0.95); }
+}
+
+.bg-stars, .bg-particles {
+  position: absolute;
+  inset: 0;
+}
+
+.bg-star {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--color-white);
+  opacity: 0.6;
+  animation: starTwinkle ease-in-out infinite;
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.8); }
+  50% { opacity: 0.9; transform: scale(1.2); }
+}
+
+.bg-particle {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 8px var(--color-primary);
+  opacity: 0.5;
+  animation: particleRise linear infinite;
+}
+
+@keyframes particleRise {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.4; }
+  100% { transform: translateY(-110vh) translateX(30px); opacity: 0; }
+}
+
+@media (max-width: 768px) {
+  .bg-blob { filter: blur(60px); }
+  .bg-blob-primary, .bg-blob-secondary, .bg-blob-accent {
+    width: 280px;
+    height: 280px;
+  }
+}
